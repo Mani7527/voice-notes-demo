@@ -1,0 +1,7 @@
+models/
+samples/*.wav
+samples/*.aiff
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
